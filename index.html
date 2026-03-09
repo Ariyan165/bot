@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hello Pets BD | HP_Bot</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="brand-header">
+        <div>
+          <p class="tag">Hello Pets BD Assistant</p>
+          <h1>HP_Bot</h1>
+          <p class="sub">Friendly, bilingual support for products, orders, and complaints.</p>
+        </div>
+      </header>
+
+      <section class="chat-shell" aria-label="HP_Bot chat">
+        <div class="chat-head">
+          <div>
+            <h2>HP_Bot</h2>
+            <p>Online 24/7</p>
+          </div>
+          <button id="clearChat" class="ghost-btn" type="button">Clear</button>
+        </div>
+
+        <div id="chatMessages" class="chat-messages" aria-live="polite"></div>
+
+        <form id="chatForm" class="chat-input-row">
+          <input
+            id="userInput"
+            type="text"
+            placeholder="Type in English or বাংলা..."
+            autocomplete="off"
+            required
+          />
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
