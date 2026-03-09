@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hello Pets BD | HP_Bot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="info-card">
+        <h1>Hello Pets BD Assistant</h1>
+        <p>
+          HP_Bot is a bilingual (বাংলা + English) customer support assistant for
+          product discovery, order help, complaint handling, and order tracking.
+        </p>
+      </section>
+    </main>
+
+    <button id="chat-toggle" class="chat-toggle" aria-label="Open HP_Bot chat">
+      <span>💬</span>
+      <span>HP_Bot</span>
+    </button>
+
+    <section id="chat-widget" class="chat-widget hidden" aria-live="polite">
+      <header class="chat-header">
+        <div>
+          <h2>HP_Bot</h2>
+          <p>24/7 Support • বাংলা + English</p>
+        </div>
+        <button id="chat-close" aria-label="Close chat">×</button>
+      </header>
+
+      <div id="chat-messages" class="chat-messages"></div>
+
+      <div class="quick-actions" id="quick-actions">
+        <button data-action="product">Product Help</button>
+        <button data-action="order">Place Order</button>
+        <button data-action="status">Track Order</button>
+        <button data-action="complaint">Report Issue</button>
+      </div>
+
+      <form id="chat-form" class="chat-form">
+        <input
+          id="chat-input"
+          type="text"
+          autocomplete="off"
+          placeholder="Type your message..."
+          required
+        />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+    <script>
+      window.HP_BOT_CONFIG = {
+        botName: 'HP_Bot',
+        shopifyDomain: 'hellopetsbd.myshopify.com',
+        storefrontAccessToken: 'REPLACE_WITH_STOREFRONT_ACCESS_TOKEN',
+        appsScriptEndpoint:
+          'https://script.google.com/macros/s/AKfycbys4H9MiX0y4UBU9if-CIVRHTVotdwbbSzAo4WIwx5Nj7Loeuj7uZuyYM7wvruzzTI2/exec',
+        whatsappUrl: 'https://wa.me/+8801306616661'
+      };
+    </script>
+    <script src="app.js"></script>
+  </body>
+</html>
